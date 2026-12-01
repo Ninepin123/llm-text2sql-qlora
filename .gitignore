@@ -1,0 +1,28 @@
+# Large artifacts - never commit
+outputs/
+data/
+wandb/
+runs/
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Notebooks / editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# smoke-test reports are throwaway
+reports/smoke/

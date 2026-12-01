@@ -1,0 +1,25 @@
+# Scale-up run for a Kaggle/Colab T4 16 GB (no bf16 -> fp16).
+run_name: kaggle-qwen2.5-3b
+model_name: Qwen/Qwen2.5-3B-Instruct
+load_in_4bit: true
+
+n_train: 30000
+n_val: 500
+n_test: 1000
+
+max_steps: -1
+num_train_epochs: 1
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 4
+learning_rate: 2.0e-4
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+logging_steps: 10
+eval_steps: 100
+max_length: 512
+
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+eval_batch_size: 16

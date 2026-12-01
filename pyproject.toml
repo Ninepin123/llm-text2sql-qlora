@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text2sql"
+version = "0.1.0"
+description = "QLoRA fine-tuning of small instruct LLMs for Text-to-SQL with rigorous before/after evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ninepin123" }]
+keywords = ["text2sql", "qlora", "lora", "peft", "fine-tuning", "llm", "sqlite"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch",
+    "transformers>=4.46",
+    "datasets>=2.20",
+    "accelerate>=1.0",
+    "peft>=0.13",
+    "trl>=0.11",
+    "bitsandbytes>=0.43",
+    "sqlglot>=23.0",
+    "pyyaml>=6.0",
+    "numpy",
+    "pandas",
+    "matplotlib>=3.8",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+app = ["gradio>=4.0"]
+tensorboard = ["tensorboard"]
+
+[project.urls]
+Homepage = "https://github.com/Ninepin123/llm-text2sql-qlora"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "app"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

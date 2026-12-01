@@ -1,0 +1,30 @@
+{
+  "run_name": "local-qwen2.5-1.5b",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "runtime_seconds": 1349.6,
+  "peak_gpu_memory_allocated_mb": 3190.2,
+  "trainable_parameters": 18464768,
+  "total_parameters": 907081216,
+  "trainable_percent": 2.0356,
+  "steps": 375,
+  "final_train_loss": 0.04339352548122406,
+  "final_eval_loss": 0.04224836453795433,
+  "hyperparameters": {
+    "n_train": 6000,
+    "n_val": 200,
+    "max_steps": -1,
+    "num_train_epochs": 1,
+    "per_device_train_batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0002,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.03,
+    "warmup_steps": 11,
+    "max_length": 512,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "load_in_4bit": true,
+    "seed": 42
+  }
+}

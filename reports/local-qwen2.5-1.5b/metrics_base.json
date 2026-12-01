@@ -1,0 +1,17 @@
+{
+  "n": 500,
+  "exact_match": 0.334,
+  "executable": 0.954,
+  "execution_accuracy": 0.48261758691206547,
+  "counts": {
+    "n": 500,
+    "n_exact": 167,
+    "n_executable": 477,
+    "n_execution_valid": 489,
+    "n_execution_match": 236,
+    "n_gold_errors": 11
+  },
+  "variant": "base",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null
+}
